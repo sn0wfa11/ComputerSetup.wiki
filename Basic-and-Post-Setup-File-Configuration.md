@@ -12,4 +12,13 @@ All lines are parsed by semicolons between values.  Example:
 `XCOPY;E:\host;C:\Windows\System32\drivers\etc`
 
 # Commands
-### [CMD command](https://github.com/jhale85446/ComputerSetup/wiki/CMD-Command)
+### [CMD Command](https://github.com/jhale85446/ComputerSetup/wiki/CMD-Command)
+
+### [REG Command](https://github.com/jhale85446/ComputerSetup/wiki/REG-Command)
+
+### [RUN and XRUN Commands](https://github.com/jhale85446/ComputerSetup/wiki/RUN-and-XRUN-Commands)
+
+### [COPY and XCOPY Commands](https://github.com/jhale85446/ComputerSetup/wiki/COPY-and-XCOPY-Commands)
+
+# Example Setup File
+Under Construction
