@@ -15,7 +15,7 @@ This application is built to be a stand alone .exe file. It is designed to run o
 
 1. Place ComputerSetup.exe in its own (preferably empty) directory on a USB thumb drive or network drive.
 2. Run ComputerSetup.exe. It will look for the two directories and two setup files that it needs, not finding them it will ask if you want them created.
-3. Click "Yes" on all four of the prompts. The program will create two directories "Applications" and "Links", and two files "basic_setup.txt" and "post_setup.txt" in the program's home directory.
+3. Click "Yes" on all four of the prompts. The program will create three directories "Applications", "Links", and "Files", and two files "basic_setup.txt" and "post_setup.txt" in the program's home directory.
 4. Exit the application once it starts up and begin configuration.
 
 Note: Since the word "Setup" is in the name of this application, sometime Windows may say something like "ComputerSetup may not have installed correctly..." Just click "It Installed Correctly" or a corresponding button.
