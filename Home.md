@@ -6,7 +6,7 @@ If not you can download it from [Microsoft's .NET 4.5.1 Page](https://www.micros
 You are welcome to change the target version of .NET yourself if you download the source code and open it in Visual Studio.
 
 ## Download
-Click the following link to download the current release of ComputerSetup.
+Click the following link, then click "View Raw" to download the current release of ComputerSetup.
 
 [ComputerSetup Current Release](https://github.com/jhale85446/ComputerSetup/blob/master/ComputerSetup/bin/Release/ComputerSetup.exe)
 
