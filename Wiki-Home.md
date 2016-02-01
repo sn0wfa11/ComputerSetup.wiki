@@ -12,6 +12,7 @@ Click the following link to download the current release of ComputerSetup.
 
 ## Installation
 This application is built to be a stand alone .exe file. It is designed to run on a USB thumb drive, a network drive, etc and doesn't need to be "installed", but it will need to be setup as follows:
+
 1. Place ComputerSetup.exe in its own (preferably empty) directory on a USB thumb drive or network drive.
 2. Run ComputerSetup.exe. It will look for the two directories and two setup files that it needs, not finding them it will ask if you want them created.
 3. Click "Yes" on all four of the prompts. The program will create two directories "Applications" and "Links", and two files "basic_setup.txt" and "post_setup.txt" in the program's home directory.
