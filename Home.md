@@ -20,8 +20,5 @@ This application is built to be a stand alone .exe file. It is designed to run o
 
 Note: Since the word "Setup" is in the name of this application, sometime Windows may say something like "ComputerSetup may not have installed correctly..." Just click "It Installed Correctly" or a corresponding button.
 
-## Configuration
-[Visit the Configuration Wiki Pages](https://github.com/jhale85446/ComputerSetup/wiki/Configuration-Overview)
-
-## Using ComputerSetup
-[Visit the Using ComputerSetup Wiki Pages](https://github.com/jhale85446/ComputerSetup/wiki/Using-ComputerSetup)
+## Usage and Configuration
+[Visit the Usage and Configuration Wiki Page](https://github.com/jhale85446/ComputerSetup/wiki/Usage-and-Configuration)
