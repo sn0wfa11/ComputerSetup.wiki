@@ -18,5 +18,7 @@ This application is built to be a stand alone .exe file. It is designed to run o
 3. Click "Yes" on all four of the prompts. The program will create two directories "Applications" and "Links", and two files "basic_setup.txt" and "post_setup.txt" in the program's home directory.
 4. Exit the application once it starts up and begin configuration.
 
-## Configuration
+Note: Since the word "Setup" is in the name of this application, sometime Windows may say something like "ComputerSetup may not have installed correctly..." Just click "It Installed Correctly" or a corresponding button.
 
+## Configuration
+[Visit the Configuration Wiki Page]()
