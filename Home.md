@@ -24,4 +24,4 @@ Note: Since the word "Setup" is in the name of this application, sometime Window
 [Visit the Configuration Wiki Pages](https://github.com/jhale85446/ComputerSetup/wiki/Configuration-Overview)
 
 ## Using ComputerSetup
-[Visit the Using ComputerSetup Wiki Pages]()
+[Visit the Using ComputerSetup Wiki Pages](https://github.com/jhale85446/ComputerSetup/wiki/Using-ComputerSetup)
