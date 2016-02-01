@@ -12,4 +12,4 @@ All lines are parsed by semicolons between values.  Example:
 `XCOPY;E:\host;C:\Windows\System32\drivers\etc`
 
 # Commands
-### CMD command
+### [CMD command](https://github.com/jhale85446/ComputerSetup/wiki/CMD-Command)
