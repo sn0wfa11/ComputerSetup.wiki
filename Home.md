@@ -11,12 +11,12 @@ Click the following link, then click "View Raw" to download the current release 
 [ComputerSetup Current Release](https://github.com/jhale85446/ComputerSetup/blob/master/ComputerSetup/bin/Release/ComputerSetup.exe)
 
 ## Installation
-This application is built to be a stand alone .exe file. It is designed to run on a USB thumb drive, a network drive, etc and doesn't need to be "installed", but it will need to be setup as follows:
+This application is built to be a stand alone .exe file. It is designed to run on a USB thumb drive, a network drive, etc. and doesn't need to be "installed", but it will need to be setup as follows:
 
 1. Place ComputerSetup.exe in its own (preferably empty) directory on a USB thumb drive or network drive.
 2. Run ComputerSetup.exe. It will look for the two directories and two setup files that it needs, not finding them it will ask if you want them created.
 3. Click "Yes" on all four of the prompts. The program will create three directories "Applications", "Links", and "Files", and two files "basic_setup.txt" and "post_setup.txt" in the program's home directory.
-4. Exit the application once it starts up and begin configuration.
+4. Exit the application once it starts up and begins configuration.
 
 Note: Since the word "Setup" is in the name of this application, sometimes Windows may say something like "ComputerSetup may not have installed correctly..." Just click "It Installed Correctly" or a corresponding button.
 
